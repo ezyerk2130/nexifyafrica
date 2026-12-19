@@ -8,7 +8,8 @@ on:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # Pin 24.04: ubuntu-latest (26.04) is not supported by Playwright browser install yet.
+    runs-on: ubuntu-24.04
     env:
       NEXT_PUBLIC_SANITY_PROJECT_ID: placeholder
       NEXT_PUBLIC_SANITY_DATASET: production

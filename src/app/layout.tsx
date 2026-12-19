@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Inter } from "next/font/google";
 import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
@@ -45,6 +45,11 @@ const polymathDisplay = localFont({
 
 const FALLBACK_DESCRIPTION =
   "Strategy, brand systems, and digital products for Africa's most disruptive thinkers.";
+
+export const viewport: Viewport = {
+  themeColor: "#003B8C",
+  viewportFit: "cover",
+};
 
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings().catch(() => null);
