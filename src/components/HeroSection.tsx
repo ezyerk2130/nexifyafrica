@@ -12,6 +12,8 @@ const LEGACY_CTA_TEXT = "Our work";
 const LEGACY_CTA_HREF = "#work";
 const DEFAULT_CTA_TEXT = "Contact us today";
 const DEFAULT_CTA_HREF = "/contact";
+const SECONDARY_CTA_TEXT = "View work";
+const SECONDARY_CTA_HREF = "/case-studies";
 
 function hasText(value?: string | string[]): boolean {
   if (Array.isArray(value)) return value.length > 0;
@@ -51,12 +53,20 @@ export default function HeroSection({
       lines={heroLines}
       revealLines={heroReveal}
       cta={
-        <a
-          href={buttonHref}
-          className="site-button hero-cta-button border border-solid border-white bg-transparent"
-        >
-          {buttonText}
-        </a>
+        <div className="hero-cta-row">
+          <a
+            href={buttonHref}
+            className="site-button hero-cta-button border border-solid border-white bg-transparent"
+          >
+            {buttonText}
+          </a>
+          <a
+            href={safeHref(SECONDARY_CTA_HREF, SECONDARY_CTA_HREF)}
+            className="site-button hero-cta-button border border-solid border-white bg-transparent"
+          >
+            {SECONDARY_CTA_TEXT}
+          </a>
+        </div>
       }
     />
   );

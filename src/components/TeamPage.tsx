@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import Image from "next/image";
 import Footer from "@/components/Footer";
 import TeamHero from "@/components/TeamHero";
@@ -24,19 +24,14 @@ function TeamCard({
   defaultImageUrl: string;
   index: number;
 }) {
-  const [isHovered, setIsHovered] = useState(false);
   const imageSrc = member.portraitUrl ?? defaultImageUrl;
 
   return (
     <div className="team-card-wrap">
       <article
-        className={`card-team ${isHovered ? "card-team--hover" : ""}`}
+        className="card-team"
         tabIndex={0}
         aria-label={`${member.name}, ${member.role}`}
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-        onFocus={() => setIsHovered(true)}
-        onBlur={() => setIsHovered(false)}
       >
         <div className="team-card-media">
           <Image

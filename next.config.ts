@@ -30,6 +30,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   // Allow phone/LAN access in dev so /_next/* scripts load (not just the blue shell)
   allowedDevOrigins: [
+    "127.0.0.1",
+    "localhost",
     "192.168.1.221",
     "192.168.1.*",
     "192.168.0.*",

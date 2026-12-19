@@ -160,6 +160,8 @@ export default function PinnedHero({
         }
         gsap.set(introLines, { color: "#ffffff" });
         gsap.set(whiteOverlay, { opacity: 0 });
+        gsap.set(words, { y: "100%" });
+        gsap.set(headerItems, { opacity: 0, y: -16 });
 
         const loadTl = gsap.timeline({ defaults: { ease: "power4.out" } });
 

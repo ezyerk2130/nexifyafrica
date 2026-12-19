@@ -108,7 +108,7 @@ export default function SiteNav({
           <Link
             key={item.label}
             href={item.href}
-            className="transition-opacity duration-300 hover:opacity-60"
+            className="transition-opacity duration-150 hover:opacity-60"
           >
             {item.label}
           </Link>
@@ -119,7 +119,7 @@ export default function SiteNav({
         />
         <Link
           href={contactLink.href}
-          className="transition-opacity duration-300 hover:opacity-60"
+          className="transition-opacity duration-150 hover:opacity-60"
         >
           {contactLink.label}
         </Link>
@@ -128,7 +128,7 @@ export default function SiteNav({
       <div className={`${itemClass}flex items-center gap-5 lg:hidden`}>
         <Link
           href={contactLink.href}
-          className={`text-sm transition-opacity duration-300 hover:opacity-60 ${logoColor}`}
+          className={`text-sm transition-opacity duration-150 hover:opacity-60 ${logoColor}`}
           onClick={closeMenu}
         >
           {contactLink.label}
@@ -179,7 +179,7 @@ export default function SiteNav({
               <Link
                 key={item.label}
                 href={item.href}
-                className="transition-opacity duration-300 hover:opacity-70"
+                className="transition-opacity duration-150 hover:opacity-70"
                 onClick={closeMenu}
               >
                 {item.label}
@@ -187,7 +187,7 @@ export default function SiteNav({
             ))}
             <Link
               href={contactLink.href}
-              className="transition-opacity duration-300 hover:opacity-70"
+              className="transition-opacity duration-150 hover:opacity-70"
               onClick={closeMenu}
             >
               {contactLink.label}
