@@ -143,6 +143,9 @@ export default async function RootLayout({
               opacity: 1 !important;
               transform: none !important;
             }
+            .manifesto-editorial-hero-reveal {
+              opacity: 1 !important;
+            }
           `}</style>
         </noscript>
         <a href="#main-content" className="skip-link">
