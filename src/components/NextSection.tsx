@@ -52,7 +52,7 @@ function PrincipleCard({
           src={imageSrc}
           alt={imageAlt}
           fill
-          sizes="(max-width: 1023px) 240px, 280px"
+          sizes="(max-width: 1023px) 264px, 336px"
           className="home-principle-card-image"
         />
       </div>
