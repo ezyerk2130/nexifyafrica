@@ -1,5 +1,5 @@
-import Link from "next/link";
 import NotFoundIllustration from "@/components/NotFoundIllustration";
+import { SiteButton } from "@/components/SiteButton";
 
 export default function NotFound() {
   return (
@@ -9,12 +9,9 @@ export default function NotFound() {
       <h1 className="not-found-message">
         Nothing here, but that&apos;s okay
       </h1>
-      <Link
-        href="/"
-        className="site-button mt-10 border border-solid border-white bg-transparent"
-      >
+      <SiteButton href="/" className="mt-10">
         Back to homepage
-      </Link>
+      </SiteButton>
     </main>
   );
 }

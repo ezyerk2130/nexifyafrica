@@ -1,6 +1,7 @@
 "use client";
 
 import PinnedHero from "@/components/PinnedHero";
+import { SiteButton } from "@/components/SiteButton";
 import { safeHref } from "@/lib/url";
 
 const DEFAULT_LINES = "A Force For Progress in Tech Across Africa";
@@ -54,18 +55,15 @@ export default function HeroSection({
       revealLines={heroReveal}
       cta={
         <div className="hero-cta-row">
-          <a
-            href={buttonHref}
-            className="site-button hero-cta-button border border-solid border-white bg-transparent"
-          >
+          <SiteButton href={buttonHref} className="hero-cta-button">
             {buttonText}
-          </a>
-          <a
+          </SiteButton>
+          <SiteButton
             href={safeHref(SECONDARY_CTA_HREF, SECONDARY_CTA_HREF)}
-            className="site-button hero-cta-button border border-solid border-white bg-transparent"
+            className="hero-cta-button"
           >
             {SECONDARY_CTA_TEXT}
-          </a>
+          </SiteButton>
         </div>
       }
     />

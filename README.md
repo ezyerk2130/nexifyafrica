@@ -148,7 +148,7 @@ nexifyafrica/
 | Display font | Polymath Display | Headlines, hero copy |
 | Body font | Inter | Paragraphs, UI, forms |
 
-Buttons use the `.site-button` utility (white outline on blue backgrounds; `.site-button--blue` on light sections).
+Buttons use the `SiteButton` component (white CTA bar with brand-blue label and arrow icon patch; `variant="primary-on-light"` on light sections).
 
 ---
 

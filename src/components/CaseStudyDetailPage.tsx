@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import CaseStudyHero from "@/components/CaseStudyHero";
-import Link from "next/link";
+import { SiteButton } from "@/components/SiteButton";
 import Footer from "@/components/Footer";
 import type { CaseStudyContentBlock, CaseStudyDetail } from "@/data/caseStudies";
 
@@ -155,9 +155,9 @@ export default function CaseStudyDetailPage({ study }: CaseStudyDetailPageProps)
             Tell us about your product, brand, or operations challenge — we&apos;ll
             help you scope the right next step.
           </p>
-          <Link href="/contact" className="site-button site-button--blue">
+          <SiteButton href="/contact" variant="primary-on-light">
             Talk to us
-          </Link>
+          </SiteButton>
         </div>
       </section>
 

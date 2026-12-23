@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import Footer from "@/components/Footer";
+import { SiteButton } from "@/components/SiteButton";
 import PinnedHero from "@/components/PinnedHero";
 
 type Cta = { label: string; href: string };
@@ -39,17 +39,14 @@ export default function ComingSoonPage({
           </h2>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             {primaryCta ? (
-              <Link href={primaryCta.href} className="site-button site-button--blue">
+              <SiteButton href={primaryCta.href} variant="primary-on-light">
                 {primaryCta.label}
-              </Link>
+              </SiteButton>
             ) : null}
             {secondaryCta ? (
-              <Link
-                href={secondaryCta.href}
-                className="site-button site-button--blue bg-transparent"
-              >
+              <SiteButton href={secondaryCta.href} variant="primary-on-light">
                 {secondaryCta.label}
-              </Link>
+              </SiteButton>
             ) : null}
           </div>
         </div>

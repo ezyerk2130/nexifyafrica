@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import Link from "next/link";
+import { SiteButton } from "@/components/SiteButton";
 import Image from "next/image";
 import CaseStudiesHero from "@/components/CaseStudiesHero";
 import Footer from "@/components/Footer";
@@ -104,22 +104,23 @@ export default function CaseStudiesPage({
                   </div>
 
                   {study.slug ? (
-                    <Link
+                    <SiteButton
                       href={`/case-studies/${caseStudyPathSegment(study.slug)}`}
-                      className="site-button site-button--blue w-full shrink-0 justify-center lg:w-auto"
+                      variant="primary-on-light"
+                      className="w-full shrink-0 lg:w-auto"
                     >
                       Read case study
-                    </Link>
+                    </SiteButton>
                   ) : (
-                    <button
+                    <SiteButton
                       type="button"
+                      variant="primary-on-light"
                       disabled
-                      aria-disabled="true"
+                      className="w-full shrink-0 lg:w-auto"
                       title="Full case study coming soon"
-                      className="site-button site-button--blue site-button--disabled w-full shrink-0 justify-center lg:w-auto"
                     >
                       Coming soon
-                    </button>
+                    </SiteButton>
                   )}
                 </div>
               </article>

@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Footer from "@/components/Footer";
+import { SiteButton } from "@/components/SiteButton";
 import SiteNav from "@/components/SiteNav";
 import {
   articlePath,
@@ -436,10 +437,13 @@ export default function ArticleDetailPage({
                 </p>
                 <div>
                   <h2 id="article-related-heading">News and insights from our team</h2>
-                  <Link href="/articles" className="site-button site-button--blue article-detail-related-button">
+                  <SiteButton
+                    href="/articles"
+                    variant="primary-on-light"
+                    className="article-detail-related-button"
+                  >
                     View all articles
-                    <ArrowIcon />
-                  </Link>
+                  </SiteButton>
                 </div>
               </div>
 
