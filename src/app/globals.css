@@ -1091,18 +1091,19 @@ html.lenis body {
 }
 
 .home-principle-card {
-  --principle-card-width: 18.5rem;
-  --principle-card-min-height: 20rem;
+  --principle-card-width: 13.75rem;
+  --principle-card-height: 26.25rem;
+  --principle-accent: #003b8c;
   display: flex;
   width: var(--principle-card-width);
-  min-height: var(--principle-card-min-height);
+  height: var(--principle-card-height);
   flex-direction: column;
-  justify-content: space-between;
   flex-shrink: 0;
-  padding: 33px;
-  background-color: #ffffff;
-  border: 1px solid var(--tokens--border);
-  border-radius: 20px;
+  overflow: hidden;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: var(--principle-accent);
 }
 
 @media (min-width: 768px) {
@@ -1114,65 +1115,79 @@ html.lenis body {
 
 @media (min-width: 1024px) {
   .home-principle-card {
-    --principle-card-width: 522.641px;
-    --principle-card-min-height: 400px;
-    width: 522.641px;
-    height: 400px;
-    min-height: 400px;
+    --principle-card-width: 17.5rem;
+    --principle-card-height: 30rem;
   }
 }
 
-.home-principle-card-top {
+.home-principle-card-panel {
+  position: relative;
   display: flex;
+  flex: 0 0 72%;
   flex-direction: column;
-  gap: 1.5rem;
+  justify-content: flex-end;
+  min-height: 0;
+  padding: 1.25rem 2.75rem 1.25rem 1.25rem;
+  background-color: var(--principle-accent);
 }
 
-.home-principle-icon-wrap {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 3.25rem;
-  height: 3.25rem;
-  flex-shrink: 0;
-  border-radius: 14px;
-  background-color: #e8ebef;
-  color: #0c1018;
-}
-
-.home-principle-icon-wrap svg {
-  width: 1.5rem;
-  height: 1.5rem;
+.home-principle-index {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  font-family: var(--font-polymath-display), system-ui, sans-serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #ffffff;
 }
 
 .home-principle-title {
+  position: absolute;
+  top: 1rem;
+  right: 0.5rem;
+  bottom: 1rem;
   margin: 0;
+  max-height: calc(100% - 2rem);
   font-family: var(--font-polymath-display), system-ui, sans-serif;
-  font-size: 32px;
+  font-size: clamp(1.375rem, 3.2vw, 1.75rem);
   font-weight: 400;
-  line-height: 1.2;
+  line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #0c1018;
-}
-
-@media (min-width: 1024px) {
-  .home-principle-icon-wrap {
-    width: 3.75rem;
-    height: 3.75rem;
-    border-radius: 16px;
-  }
-
-  .home-principle-icon-wrap svg {
-    width: 1.625rem;
-    height: 1.625rem;
-  }
+  color: #ffffff;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
 }
 
 .home-principle-description {
-  margin: 2rem 0 0;
-  font-size: 16px;
-  line-height: 1.55;
-  color: #4b5563;
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 100%;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+  text-wrap: pretty;
+}
+
+@media (min-width: 1024px) {
+  .home-principle-description {
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+}
+
+.home-principle-card-photo {
+  position: relative;
+  flex: 0 0 28%;
+  min-height: 0;
+  background-color: #0c1018;
+}
+
+.home-principle-card-image {
+  object-fit: cover;
+  object-position: center;
 }
 
 /* Homepage services grid */
