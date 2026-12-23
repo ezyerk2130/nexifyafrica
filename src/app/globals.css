@@ -1120,10 +1120,11 @@ html.lenis body {
   }
 }
 
+/* Panel / photo split ≈ 1031 : 206.188 (83.33% / 16.67%) at 1920px artboard width */
 .home-principle-card-panel {
   position: relative;
   display: flex;
-  flex: 0 0 72%;
+  flex: 0 0 83.33%;
   flex-direction: column;
   justify-content: flex-end;
   min-height: 0;
@@ -1180,7 +1181,7 @@ html.lenis body {
 
 .home-principle-card-photo {
   position: relative;
-  flex: 0 0 28%;
+  flex: 0 0 16.67%;
   min-height: 0;
   background-color: #0c1018;
 }
