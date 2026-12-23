@@ -13,8 +13,6 @@ const LEGACY_CTA_TEXT = "Our work";
 const LEGACY_CTA_HREF = "#work";
 const DEFAULT_CTA_TEXT = "Contact us today";
 const DEFAULT_CTA_HREF = "/contact";
-const SECONDARY_CTA_TEXT = "View work";
-const SECONDARY_CTA_HREF = "/case-studies";
 
 function hasText(value?: string | string[]): boolean {
   if (Array.isArray(value)) return value.length > 0;
@@ -57,12 +55,6 @@ export default function HeroSection({
         <div className="hero-cta-row">
           <SiteButton href={buttonHref} className="hero-cta-button">
             {buttonText}
-          </SiteButton>
-          <SiteButton
-            href={safeHref(SECONDARY_CTA_HREF, SECONDARY_CTA_HREF)}
-            className="hero-cta-button"
-          >
-            {SECONDARY_CTA_TEXT}
           </SiteButton>
         </div>
       }

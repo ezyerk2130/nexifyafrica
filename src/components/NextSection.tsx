@@ -1,12 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
-import PrincipleIcon from "@/components/PrincipleIcon";
 import RevealText from "@/components/RevealText";
 import {
   HOME_PRINCIPLES,
   HOME_PRINCIPLES_HEADING,
-  type PrincipleIconId,
+  getPrincipleCardVisuals,
 } from "@/data/homePrinciples";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import { useScrollWordReveal } from "@/hooks/useScrollWordReveal";
@@ -15,7 +15,7 @@ import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 
 type PrincipleItem = {
   id?: string;
-  icon: string;
+  icon?: string;
   title: string;
   description: string;
 };
@@ -27,16 +27,33 @@ type ScrollMetrics = {
   totalScroll: number;
 };
 
-function PrincipleCard({ icon, title, description }: PrincipleItem) {
+function PrincipleCard({
+  index,
+  title,
+  description,
+}: PrincipleItem & { index: number }) {
+  const { imageSrc, imageAlt } = getPrincipleCardVisuals(index);
+  const indexLabel = String(index + 1).padStart(2, "0");
+
   return (
     <article className="home-principle-card">
-      <div className="home-principle-card-top">
-        <div className="home-principle-icon-wrap">
-          <PrincipleIcon id={icon as PrincipleIconId} />
-        </div>
+      <div className="home-principle-card-panel">
+        <span className="home-principle-index" aria-hidden="true">
+          {indexLabel}
+        </span>
         <h3 className="home-principle-title">{title}</h3>
+        <p className="home-principle-description">{description}</p>
       </div>
-      <p className="home-principle-description">{description}</p>
+      <div className="home-principle-card-photo">
+        <Image
+          src={imageSrc}
+          alt={imageAlt}
+          fill
+          sizes="(max-width: 1023px) 264px, 336px"
+          className="home-principle-card-image"
+          objectFit="cover"
+        />
+      </div>
     </article>
   );
 }
@@ -56,7 +73,11 @@ function PrinciplesList({
   return (
     <div className="home-marquee-list">
       {principles.map((principle, i) => (
-        <PrincipleCard key={principle.id ?? i} {...principle} />
+        <PrincipleCard
+          key={principle.id ?? i}
+          index={i}
+          {...principle}
+        />
       ))}
     </div>
   );

@@ -4,6 +4,7 @@
  * Usage:
  *   1. Set SANITY_API_WRITE_TOKEN in .env.local (Editor token from sanity.io/manage)
  *   2. npx tsx scripts/seed-sanity.ts
+ *      npx tsx scripts/seed-sanity.ts --principles-only   # patch principle docs only
  *
  * This script is safe to run multiple times (uses createOrReplace).
  */
@@ -13,6 +14,7 @@ import { basename, join } from "node:path";
 import { createClient } from "@sanity/client";
 import { config as loadEnv } from "dotenv";
 import { ARTICLES, type ArticleDetail } from "../src/data/articles";
+import { HOME_PRINCIPLES } from "../src/data/homePrinciples";
 
 loadEnv({ path: ".env.local" });
 
@@ -45,14 +47,14 @@ const faqItems = [
   { id: "contact", question: "How do I get in touch?", answer: "Reach us at info@nexifyafrica.com or +255 687 473 582. You can also use the contact form on our site — we respond to every serious inquiry within one business day.", order: 7 },
 ];
 
-const principles = [
-  { id: "practical-first", icon: "check-circle", title: "Practical first", description: "We build for everyday operations and real users — not presentations that never ship.", order: 1 },
-  { id: "people-over-process", icon: "people", title: "People over process", description: "Systems should support your team doing their best work, never the other way around.", order: 2 },
-  { id: "clarity-beats-complexity", icon: "eye", title: "Clarity beats complexity", description: "If something needs constant explanation, it is probably too complicated.", order: 3 },
-  { id: "built-to-scale", icon: "layers", title: "Built to scale", description: "What we design at ten people should still work at a hundred.", order: 4 },
-  { id: "senior-involvement", icon: "book", title: "Senior involvement", description: "You work directly with experienced people, from strategy through launch.", order: 5 },
-  { id: "designed-not-copied", icon: "pen", title: "Designed, not copied", description: "We do not reuse frameworks — we design systems around your goals.", order: 6 },
-];
+/** Principle copy matches `src/data/homePrinciples.ts` (card images/accent stay code-only). */
+const principles = HOME_PRINCIPLES.map((p, index) => ({
+  id: p.id,
+  icon: p.icon,
+  title: p.title,
+  description: p.description,
+  order: index + 1,
+}));
 
 const teamMembers = [
   { id: "john-kowalski", name: "John Kowalski", role: "Partner", order: 1 },
@@ -552,17 +554,35 @@ async function seed() {
   }
 
   const articlesOnly = process.argv.includes("--articles-only");
+  const principlesOnly = process.argv.includes("--principles-only");
 
   console.log(
     articlesOnly
       ? "Seeding Sanity blog articles...\n"
-      : "Seeding Sanity dataset...\n",
+      : principlesOnly
+        ? "Patching Sanity principle documents...\n"
+        : "Seeding Sanity dataset...\n",
   );
 
   if (articlesOnly) {
     await client.createOrReplace(blogPage);
     await seedArticles();
     console.log("\nDone! Refresh /studio and open Blog Articles.");
+    return;
+  }
+
+  if (principlesOnly) {
+    for (const p of principles) {
+      await client.createOrReplace({
+        _id: `principle-${p.id}`,
+        _type: "principle",
+        ...p,
+      });
+      console.log(`  ✓ principle: ${p.title}`);
+    }
+    console.log(
+      "\nDone! Principle copy updated. Card photos and accent colors remain static in src/data/homePrinciples.ts.",
+    );
     return;
   }
 

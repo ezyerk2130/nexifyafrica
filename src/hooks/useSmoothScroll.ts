@@ -3,6 +3,7 @@
 import { useEffect, useLayoutEffect, useRef } from "react";
 import Lenis from "lenis";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
+import { smoothScroll } from "@/lib/animation";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 
 /** Lenis stays desktop-only; mobile uses native scroll with ScrollTrigger pin. */
@@ -31,10 +32,11 @@ export function useSmoothScroll(enabled = true, resetKey?: string) {
 
       const lenis = new Lenis({
         autoRaf: true,
-        lerp: 0.1,
+        lerp: smoothScroll.lerp,
         smoothWheel: true,
-        wheelMultiplier: 1,
-        touchMultiplier: 1,
+        wheelMultiplier: smoothScroll.wheelMultiplier,
+        touchMultiplier: smoothScroll.touchMultiplier,
+        anchors: true,
       });
       lenisRef.current = lenis;
 
@@ -53,6 +55,7 @@ export function useSmoothScroll(enabled = true, resetKey?: string) {
             height: window.innerHeight,
           };
         },
+        scrollHeight: () => scroller.scrollHeight,
       });
 
       lenis.on("scroll", ScrollTrigger.update);
