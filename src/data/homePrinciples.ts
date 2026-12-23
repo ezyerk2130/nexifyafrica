@@ -29,7 +29,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     icon: "check-circle",
     title: "Practical first",
     description:
-      "We build for everyday operations and real users —\nnot presentations that never ship.",
+      "We build for everyday operations and real users,\nnot presentations that never ship.",
     accentColor: "#003B8C",
     imageSrc: "/images/home/principles/practical-first.png",
     imageAlt: "Team member using a tablet in a warehouse setting",
@@ -79,7 +79,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     icon: "pen",
     title: "Designed, not copied",
     description:
-      "We do not reuse frameworks —\nwe design systems around your goals.",
+      "We do not reuse frameworks,\nwe design systems around your goals.",
     accentColor: "#003B8C",
     imageSrc: "/images/home/principles/designed-not-copied.png",
     imageAlt: "Creative team shaping a new digital product concept",
