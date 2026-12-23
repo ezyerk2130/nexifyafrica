@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, type CSSProperties } from "react";
+import { useRef } from "react";
 import RevealText from "@/components/RevealText";
 import {
   HOME_PRINCIPLES,
@@ -32,14 +32,11 @@ function PrincipleCard({
   title,
   description,
 }: PrincipleItem & { index: number }) {
-  const { accentColor, imageSrc, imageAlt } = getPrincipleCardVisuals(index);
+  const { imageSrc, imageAlt } = getPrincipleCardVisuals(index);
   const indexLabel = String(index + 1).padStart(2, "0");
 
   return (
-    <article
-      className="home-principle-card"
-      style={{ "--principle-accent": accentColor } as CSSProperties}
-    >
+    <article className="home-principle-card">
       <div className="home-principle-card-panel">
         <span className="home-principle-index" aria-hidden="true">
           {indexLabel}

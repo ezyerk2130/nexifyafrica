@@ -40,7 +40,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     title: "People over process",
     description:
       "Systems should support your team doing their best work, never the other way around.",
-    accentColor: "#0A2463",
+    accentColor: "#003B8C",
     imageSrc: "/images/home/principles/people-over-process.png",
     imageAlt: "Colleagues collaborating around a table",
   },
@@ -50,7 +50,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     title: "Clarity beats complexity",
     description:
       "If something needs constant explanation, it is probably too complicated.",
-    accentColor: "#1A4D6B",
+    accentColor: "#003B8C",
     imageSrc: "/images/home/principles/clarity-beats-complexity.png",
     imageAlt: "Portrait of a team member in professional attire",
   },
@@ -60,7 +60,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     title: "Built to scale",
     description:
       "What we design at ten people should still work at a hundred.",
-    accentColor: "#1E3A5F",
+    accentColor: "#003B8C",
     imageSrc: "/images/home/principles/built-to-scale.png",
     imageAlt: "Operations team reviewing logistics on a tablet",
   },
@@ -70,7 +70,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     title: "Senior involvement",
     description:
       "You work directly with experienced people, from strategy through launch.",
-    accentColor: "#2C4A7C",
+    accentColor: "#003B8C",
     imageSrc: "/images/home/principles/senior-involvement.png",
     imageAlt: "Senior consultant in a client meeting",
   },
@@ -80,7 +80,7 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     title: "Designed, not copied",
     description:
       "We do not reuse frameworks — we design systems around your goals.",
-    accentColor: "#152E4D",
+    accentColor: "#003B8C",
     imageSrc: "/images/home/principles/designed-not-copied.png",
     imageAlt: "Creative team shaping a new digital product concept",
   },
