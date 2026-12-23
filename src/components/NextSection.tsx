@@ -51,6 +51,7 @@ function PrincipleCard({
           fill
           sizes="(max-width: 1023px) 264px, 336px"
           className="home-principle-card-image"
+          objectFit="contain"
         />
       </div>
     </article>
