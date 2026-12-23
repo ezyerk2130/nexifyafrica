@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { SiteButton } from "@/components/SiteButton";
 import { useEffect } from "react";
 
 export default function Error({
@@ -25,16 +25,10 @@ export default function Error({
         An unexpected error occurred. Please try again.
       </p>
       <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-        <button
-          type="button"
-          onClick={reset}
-          className="site-button border border-solid border-white bg-transparent"
-        >
+        <SiteButton type="button" onClick={reset}>
           Try again
-        </button>
-        <Link href="/" className="site-button border border-solid border-white bg-transparent">
-          Back to home
-        </Link>
+        </SiteButton>
+        <SiteButton href="/">Back to home</SiteButton>
       </div>
     </main>
   );

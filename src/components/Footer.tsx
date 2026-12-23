@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { SiteButton } from "@/components/SiteButton";
 import { useSiteSettings } from "@/components/SiteSettingsProvider";
 
 function AfricaLogo() {
@@ -187,12 +188,12 @@ export default function Footer() {
                 className="footer-input min-h-11 flex-1 border border-white bg-transparent px-4 py-2.5 text-sm text-white placeholder:text-white/70 outline-none transition-colors focus:border-white/80"
                 aria-describedby="footer-subscribe-feedback"
               />
-              <button
+              <SiteButton
                 type="submit"
-                className="site-button justify-center border border-solid border-white bg-transparent sm:justify-start"
+                className="footer-subscribe-button"
               >
                 {subscribeButtonText}
-              </button>
+              </SiteButton>
             </form>
 
             <p

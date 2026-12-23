@@ -5,6 +5,7 @@ import { type FormEvent, useState } from "react";
 import ContactHero from "@/components/ContactHero";
 import ContactPhoneField from "@/components/ContactPhoneField";
 import Footer from "@/components/Footer";
+import { SiteButton } from "@/components/SiteButton";
 import { CONTACT_DETAILS, CONTACT_VISUAL } from "@/data/contact";
 import { isSafeHref } from "@/lib/url";
 
@@ -219,9 +220,10 @@ export default function ContactPage({ heroLines, heroRevealLines, visual, detail
                 />
               </label>
 
-              <button
+              <SiteButton
                 type="submit"
-                className="site-button site-button--blue contact-submit-button"
+                variant="primary-on-light"
+                className="contact-submit-button"
                 disabled={submitStatus === "submitting" || submitStatus === "succeeded"}
               >
                 {submitStatus === "submitting"
@@ -229,7 +231,7 @@ export default function ContactPage({ heroLines, heroRevealLines, visual, detail
                   : submitStatus === "succeeded"
                     ? FORM.submitSentText
                     : FORM.submitText}
-              </button>
+              </SiteButton>
 
               {formMessage ? (
                 <p

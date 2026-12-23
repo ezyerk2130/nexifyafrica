@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import { SiteButton } from "@/components/SiteButton";
 import { safeHref } from "@/lib/url";
 
 const DEFAULT_HEADING = "Have an idea?";
@@ -35,12 +35,7 @@ export default function HomeBuildCta({
               {displayHeading}
             </h2>
             <p className="home-build-description">{displayDescription}</p>
-            <Link
-              href={buttonHref}
-              className="site-button border border-solid border-white bg-transparent"
-            >
-              {buttonText}
-            </Link>
+            <SiteButton href={buttonHref}>{buttonText}</SiteButton>
           </div>
 
           <div className="home-build-media">

@@ -1,6 +1,7 @@
 "use client";
 
 import "./globals.css";
+import { SiteButton } from "@/components/SiteButton";
 
 export default function GlobalError({
   reset,
@@ -16,13 +17,9 @@ export default function GlobalError({
           <p className="mt-4 max-w-md text-sm text-white/80">
             A critical error occurred. Please refresh the page.
           </p>
-          <button
-            type="button"
-            onClick={reset}
-            className="site-button mt-8 border border-solid border-white bg-transparent"
-          >
+          <SiteButton type="button" className="mt-8" onClick={reset}>
             Try again
-          </button>
+          </SiteButton>
         </main>
       </body>
     </html>
