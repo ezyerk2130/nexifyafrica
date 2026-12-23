@@ -1120,15 +1120,15 @@ html.lenis body {
   }
 }
 
-/* Panel / photo split — editorial panel dominant; photo strip ~22% of card height */
+/* Panel / photo split — editorial panel dominant; photo strip ~30% of card height */
 .home-principle-card-panel {
   position: relative;
   display: flex;
-  flex: 0 0 78%;
+  flex: 0 0 70%;
   flex-direction: column;
   justify-content: flex-end;
   min-height: 0;
-  padding: 1.25rem 2.75rem 1.25rem 1.25rem;
+  padding: 1.25rem 2.75rem 1.375rem 1.25rem;
   background-color: var(--principle-accent);
 }
 
@@ -1146,11 +1146,11 @@ html.lenis body {
 
 .home-principle-title {
   position: absolute;
-  top: 1rem;
+  top: 0.75rem;
   right: 0.5rem;
-  bottom: 1rem;
+  bottom: 6.25rem;
   margin: 0;
-  max-height: calc(100% - 2rem);
+  max-height: calc(100% - 7rem);
   font-family: var(--font-polymath-display), system-ui, sans-serif;
   font-size: clamp(1.375rem, 3.2vw, 1.75rem);
   font-weight: 400;
@@ -1173,15 +1173,18 @@ html.lenis body {
   position: relative;
   z-index: 1;
   margin: 0;
-  max-width: 100%;
+  max-width: 11.5rem;
   font-size: 0.8125rem;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.92);
   text-wrap: pretty;
+  white-space: pre-line;
+  overflow-wrap: break-word;
 }
 
 @media (min-width: 1024px) {
   .home-principle-description {
+    max-width: 13rem;
     font-size: 0.875rem;
     line-height: 1.55;
   }
@@ -1189,7 +1192,7 @@ html.lenis body {
 
 .home-principle-card-photo {
   position: relative;
-  flex: 0 0 22%;
+  flex: 0 0 30%;
   min-height: 0;
   background-color: #0c1018;
 }
