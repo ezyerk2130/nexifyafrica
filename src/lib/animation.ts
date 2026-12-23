@@ -17,3 +17,10 @@ export const motion = {
   },
   refreshDebounceMs: 250,
 } as const;
+
+/** Lenis tuning — lower lerp / wheelMultiplier = lazier inertial page scroll (desktop). */
+export const smoothScroll = {
+  lerp: 0.06,
+  wheelMultiplier: 0.85,
+  touchMultiplier: 1,
+} as const;
