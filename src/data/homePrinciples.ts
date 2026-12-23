@@ -31,8 +31,8 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     description:
       "We build for everyday operations and real users,\nnot presentations that never ship.",
     accentColor: "#003B8C",
-    imageSrc: "/images/home/principles/practical-first.png",
-    imageAlt: "Team member using a tablet in a warehouse setting",
+    imageSrc: "/images/home/principles/shared-strip.png",
+    imageAlt: "Modern building exterior with charts and data visualization overlay",
   },
   {
     id: "people-over-process",
@@ -41,8 +41,8 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     description:
       "Systems should support your team doing their best work,\nnever the other way around.",
     accentColor: "#003B8C",
-    imageSrc: "/images/home/principles/people-over-process.png",
-    imageAlt: "Colleagues collaborating around a table",
+    imageSrc: "/images/home/principles/shared-strip.png",
+    imageAlt: "Modern building exterior with charts and data visualization overlay",
   },
   {
     id: "clarity-beats-complexity",
@@ -51,8 +51,8 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     description:
       "If something needs constant explanation,\nit is probably too complicated.",
     accentColor: "#003B8C",
-    imageSrc: "/images/home/principles/clarity-beats-complexity.png",
-    imageAlt: "Portrait of a team member in professional attire",
+    imageSrc: "/images/home/principles/shared-strip.png",
+    imageAlt: "Modern building exterior with charts and data visualization overlay",
   },
   {
     id: "built-to-scale",
@@ -61,8 +61,8 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     description:
       "What we design at ten people\nshould still work at a hundred.",
     accentColor: "#003B8C",
-    imageSrc: "/images/home/principles/built-to-scale.png",
-    imageAlt: "Operations team reviewing logistics on a tablet",
+    imageSrc: "/images/home/principles/shared-strip.png",
+    imageAlt: "Modern building exterior with charts and data visualization overlay",
   },
   {
     id: "senior-involvement",
@@ -71,8 +71,8 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     description:
       "You work directly with experienced people,\nfrom strategy through launch.",
     accentColor: "#003B8C",
-    imageSrc: "/images/home/principles/senior-involvement.png",
-    imageAlt: "Senior consultant in a client meeting",
+    imageSrc: "/images/home/principles/shared-strip.png",
+    imageAlt: "Modern building exterior with charts and data visualization overlay",
   },
   {
     id: "designed-not-copied",
@@ -81,8 +81,8 @@ export const HOME_PRINCIPLES: readonly HomePrinciple[] = [
     description:
       "We do not reuse frameworks,\nwe design systems around your goals.",
     accentColor: "#003B8C",
-    imageSrc: "/images/home/principles/designed-not-copied.png",
-    imageAlt: "Creative team shaping a new digital product concept",
+    imageSrc: "/images/home/principles/shared-strip.png",
+    imageAlt: "Modern building exterior with charts and data visualization overlay",
   },
 ] as const;
 
