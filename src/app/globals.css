@@ -1206,7 +1206,7 @@ html.lenis body {
 }
 
 .home-principle-card-image {
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
