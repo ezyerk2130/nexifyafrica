@@ -79,6 +79,10 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       images: [ogImage],
     },
+    other: {
+      "business-profile-verification":
+        "NgKR0yME35f_d1OgV84OPnrkykIcxVUjrzOn67Rgm4A",
+    },
   };
 }
 
