@@ -41,8 +41,10 @@ function PrincipleCard({
         <span className="home-principle-index" aria-hidden="true">
           {indexLabel}
         </span>
-        <h3 className="home-principle-title">{title}</h3>
-        <p className="home-principle-description">{description}</p>
+        <div className="home-principle-card-body">
+          <h3 className="home-principle-title">{title}</h3>
+          <p className="home-principle-description">{description}</p>
+        </div>
       </div>
       <div className="home-principle-card-photo">
         <Image
