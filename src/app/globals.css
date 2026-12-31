@@ -1181,19 +1181,12 @@ html.lenis body {
   margin: 0;
   width: 100%;
   max-width: none;
-  font-size: 0.8125rem;
+  font-size: 1rem;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.92);
   text-wrap: pretty;
   white-space: pre-line;
   overflow-wrap: break-word;
-}
-
-@media (min-width: 1024px) {
-  .home-principle-description {
-    font-size: 0.875rem;
-    line-height: 1.55;
-  }
 }
 
 .home-principle-card-photo {
